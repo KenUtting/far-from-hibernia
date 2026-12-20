@@ -141,6 +141,16 @@
     margin: 10px 0;
 }
 
+.facebook-callout {
+    margin-top: 30px;
+}
+
+.facebook-callout h3 {
+    font-family: 'Eagle Lake', serif;
+    color: #f1b82d;
+    margin-top: 0;
+}
+
 .booking-btn {
     display: inline-block;
     background-color: #f1b82d;

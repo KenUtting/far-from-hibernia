@@ -103,6 +103,22 @@ body {
     background-color: rgba(255, 255, 255, 0.05);
 }
 
+.top-nav .facebook-nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1877f2;
+}
+
+.facebook-nav-link svg {
+    width: 20px;
+    height: 20px;
+}
+
+.top-nav .facebook-nav-link:hover {
+    color: #4a91f7;
+}
+
 /* Main Structural Containers for Content Sections */
 .content-container {
     max-width: 800px;
@@ -136,6 +152,25 @@ body {
     font-size: 0.9rem;
     letter-spacing: 1px;
 }
+
+.facebook-footer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #999999;
+    text-decoration: none;
+}
+
+.facebook-footer-link svg {
+    width: 18px;
+    height: 18px;
+    color: #1877f2;
+}
+
+.facebook-footer-link:hover {
+    color: #ffffff;
+}
+
 /* Responsive Layout Overrides for Mobile Phones */
 @media (max-width: 768px) {
     .header-banner {
